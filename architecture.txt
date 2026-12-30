@@ -1,0 +1,26 @@
+College LLM reconstructed architecture
+
+User
+  |
+  v
+Streamlit Web Interface
+  |
+  +--> Chapter Summaries
+  |
+  +--> Interactive Q&A
+  |
+  +--> Practical Applications
+  |
+  +--> Learning Progress
+  |
+  v
+Book Text Dataset (data/book.txt)
+  |
+  v
+Keyword Retrieval
+  |
+  v
+LLM Prompt + Retrieved Context
+  |
+  v
+Generated Educational Response
